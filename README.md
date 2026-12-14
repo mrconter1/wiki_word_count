@@ -24,11 +24,11 @@ This Python script calculates the total number of bytes and estimated words cont
    - Save the page as an HTML file
 
 2. Update the script:
-   - Set `path_to_html_file` to the location of your downloaded HTML file
+   - Set `path_to_html_file` in `count.py` to the location of your downloaded HTML file
 
 3. Run the script:
    ```
-   python wikipedia_contributions_calculator.py
+   python count.py
    ```
 
 4. View the results:
